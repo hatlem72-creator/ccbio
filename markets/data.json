@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T07:57:11.009598+00:00",
+ "updated": "2026-11-29T16:53:24.206948+00:00",
  "usdnok": 9.809000015258789,
  "btc": {
-  "price": 59280.01171875,
+  "price": 60003.83984375,
   "prev": 59321.421875,
-  "chg": -0.06980641215454941,
+  "chg": 1.150373587113207,
   "currency": "USD",
   "asof": "2026-11-29T00:00:00+00:00"
  },
@@ -32,28 +32,28 @@
      },
      "news": [
       {
+       "title": "Kongsberg Gruppen ASA (KOZ1.HA) analyst ratings, estimates and forecasts",
+       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGY0NUMHJBWjBJS0NKLUhIRWxkeWdzS21Ydkw5TFdkeTVQaldLWDZyNW0zSkEwTTNldzdtNFRFbnY2STFobnBCbFd1bmlGdlVWRFNpcjZTV29qT19rb1otdWhB?oc=5",
+       "source": "Yahoo Finance UK",
+       "date": "2026-11-28T18:51:19+00:00"
+      },
+      {
        "title": "Kongsberg Gruppen ASA (KOGO.OL) Seasonal returns chart",
        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IU1MzRDBKSzVOVER3OTI4OWVyWjVZeHJ1dm9pVXlHUTBtcExuUlduZWU5T3hzMml1alVuSVc4U3otTFVNX3UtTVFZRVEyOFZsUE1pRElCcGc1Y1hPOWcxWElHRzU5Zw?oc=5",
        "source": "Yahoo Finance UK",
        "date": "2026-11-26T21:32:28+00:00"
       },
       {
-       "title": "Kongsberg Gruppen And 2 Other Autonomous Vehicle Stocks",
-       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbG5YbURaREdHRnJLUURuWHlUNXBLcURBSzgzMnM5cU52bzB2TTFlaFNfMWcwNk1fRzhsdVFkQVBTX0gzVEtoV21rTTNhSDFuSkNIaXNlcWh3WW5zZ1pJY09wRngxRHFyWWNvLVVTMDRTb1RTeFV2clR5LVJabFQ4X0x4RVpLejl6MEZHbWZ2R0F4RlBub25nRXNna2lDUXdoTGc?oc=5",
-       "source": "Yahoo Finance",
-       "date": "2026-11-19T08:00:00+00:00"
+       "title": "KONGSBERG Delivers the DESNA Air Defence System to Ukraine",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbkFFcEJhdWZSZkZ6c3BCd3U3MURQM1JqdFZLWGlZM3Nfd3VtNFNGSEltQ3BpaGNWNmhGMm82MUZzb2hCNXREc3lUa3VQOFZXWlk1N3QtVDN5NEFGMGV2blNDUnNqTzZ3R0RoTkxrYXZuVWs4M0k2cmNoWmpCZVNxeHZhUEVvV29RVEJ0aWFOSGFlNnVBMnRRN1hEaUk1bDJE?oc=5",
+       "source": "ASDNews",
+       "date": "2026-11-24T07:36:57+00:00"
       },
       {
-       "title": "KONGSBERG awarded contract to support ESA's LISA Mission with deep space transponders",
-       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOEN3N1FUNVRselNEbDBDS0VpaEotc3B4aGxlekQ3bDNDTE9NN0lFNmFuV0lOek5INGZSVGVkTUozUUNiWGRlMEdkV21fdHhvWXkybWNyTlg4OTc5a2FJMkRfRkIxZVRBRTVNZXNHV2NZalJaWFhWdHJrODZ4R3Aza0xDbHk3Ull2cU55aEd3QzF0MU1Cc3lTN2xaTUtXRnJGLWhaMWFiOC1CeERJSlFUampuXy13OXY2YzBGU29qLUxBVTYxbVdIcmwta1h6RFp3UktWTVR4TGNKdlZmc3haeTV3cVN2aGg4YWR4YVowdlJXNFJnQmU4Vg?oc=5",
-       "source": "NTB Kommunikasjon",
-       "date": "2026-11-19T08:00:00+00:00"
-      },
-      {
-       "title": "Falkor introduces new ways to build and adopt industrial intelligence with Falkor Platform",
-       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTjlfQVY1QjY1ZElqdzJzck9NTmRmOHlITWJYdVJZTXZKN2Q4Vy1XdnRuRm1yTUtzTVlRWXV3TjJ3Ty1yQXRBVE1fRW9QRVFNQ1VXYU9aNDB4NDMyaU1SazZXT3RMOEZBR01WYUxsYWtQaDRMWlU0WC1TZ2JzekcwV2Y4eFhPSFpLNzZ2WXRCMlBmWDdydkVSSjVXZmQ2TG8xczZEcUx6VlB6ajJydExoS09xLVZaZkxYUmw4bjhRQWJpRU90MDlCd09NM3Jod2JlMUd1a05rQldDRjRkc0p5a0ZCMG9sSV9nZTg0SWwwcTB2M05RWXF1V2k0XzhsaTlt?oc=5",
-       "source": "NTB Kommunikasjon",
-       "date": "2026-11-17T08:00:00+00:00"
+       "title": "Kongsberg Gruppen (OB:KOG) Stock Forecast & Analyst Predictions",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPczBYT2c3eDhYYUZhdlFkZUR1VUpZeEs4U2lGZTIzaWFLdFYtb29YRHgzVlQyT3lYQ3Itd1gxdzFsaVUtMHFwYWtZRXRISVZaeWdoc0VsT05lVG9FNjEtNkp4djR2cGdTbEJsSjNrclJfUXJQeld1enBQY3RUaFA1bU5ndmpUMlNCaUR4RA?oc=5",
+       "source": "Simply Wall St",
+       "date": "2026-11-23T08:00:00+00:00"
       }
      ]
     },
@@ -75,12 +75,6 @@
        "date": "2026-11-27T17:54:53+00:00"
       },
       {
-       "title": "Birkenhead shipyard lined up to build Arctic Hunter uncrewed sub-hunting ships",
-       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRTBucU5XZlNlUFlnWnZiOVdCX3JRUG1ZUlRaUjlwQ0VCMUcwNllVUkx3RWZ2V3N4RE1aX0NnWHlRa1Zlc2pnYldiUVptZDdNcWZVWUpiUTg5VG1wT2FKRUF4WHpuaHRHYy1CLTg3bEkwQTRPVU1vYmE0MmQxd0V2U2I3RGJSVVRDcFZyMTBDR0dtdHlxbWpvQ0tWVTk1U204TnVVZGJESGFBV0JHSEY0ZGoxV2w2YllMY1ZYOE54YzFCN3FCTXF6UmxB?oc=5",
-       "source": "Wirral Today",
-       "date": "2026-11-17T08:00:00+00:00"
-      },
-      {
        "title": "Kongsberg proposes converting fishing trawlers into unmanned submarine-hunting vessels for Royal Navy",
        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeTdHWTNKT0ZkeHNEZEpoSmdnRnhvS3M3TjZwVDdiR2ltSGt1TVRpZTduc2lfTHM1Z0dEUjRzSWpDX0NWWFhKRE5kanhwcjNDcmNkWlVuMzlpeG9LeE1OOTNmSUNoREw4dEtlczgzb3hobVpVLWhsOWFIRk1ETXFQYVloNVhic21WY2JLSGlOWjhIUQ?oc=5",
        "source": "Mezha.net",
@@ -90,6 +84,12 @@
        "title": "Cammell Laird to build \u2018submarine hunters\u2019",
        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5blZjQUdIX1NBMWViU2JNWDBKOGpOS2h4Z1JSZU9XbzdKVXJJQUV2U2xSdnVoYVhtQUp3M1RTZHNLR2R5MEpGVWRZUEw1eXZra1BZMGM2YjhpQjd3cHdlSU1vUjRRWkNHVkVGeVFyMTBzd9IBdkFVX3lxTE9COEZudXNkZV94SGtpY2x6Q0Nwby0tM081dWk4c2hiYXVnSUV3OGVoRnJLZ1ltVEdUNTdUVlhGcWo3NVl0b2xxM0lCTDlMQ2xfQzh4U3VlVjhkaTFfbFNFLW5ENnFRWjhXeDdXRkh5WWN1akYySkE?oc=5",
        "source": "LBN Daily",
+       "date": "2026-11-16T08:00:00+00:00"
+      },
+      {
+       "title": "Wirral shipyard to build proposed autonomous vessels for Royal Navy",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcDBZLVROLThyTjRMblhldTJkSkVsMkJMbzAwOFVWWW1SNldFZ0NQeWxjZ1BZeHU5ckhRVmtPYTcxMElNaUlleVh2MU9xVG5CeTE3NUxFcGwxdnlPQk9Nem1NcnJfVms1MU1ReDRXR2NPc3d5bXdlbHdHRDZiTEtQdjhnLU1ZMG01VTZZY3QzWWFJaVU0aFlZWGpB?oc=5",
+       "source": "Wirral Globe",
        "date": "2026-11-16T08:00:00+00:00"
       }
      ]
@@ -124,16 +124,16 @@
        "date": "2026-11-24T22:08:46+00:00"
       },
       {
-       "title": "VanEck Gold Miners UCITS ETF (GDX.MI) Latest Press Releases & Corporate News - Yahoo Finance",
-       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MYjVnTDBFMWQ1cUMwNWJzU2RJNXF1XzFYVmYyUUFGLU9VY0VReVNoa3VPTmp1NmZqcXNTNFM1MXNkYTc5ZnlIVmNGb09pOGwtY0twMXVfa1dOODRfRjFkS0MtNnJ3Wnhx?oc=5",
-       "source": "Yahoo! Finance Canada",
-       "date": "2026-11-24T13:47:05+00:00"
+       "title": "7 Best Gold ETFs for 2026 and How to Invest",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOTgxMENUUWpxcm9UUmYtSW5HZDVla3NBTU1VZ0Zva3hXcVIzaWhSaE5OaGFITnJhdFIxTUxPWUhwTm9LMjRScFNOSExOTldPRE9tcmthdVhnRmQ5ZXN0OXktNGdNMzAzbkxwa00tOFgxY1U0RDM2UzI1QnRQaUlLd3pYa0stRGxpTW5vSXBNYkhkQ1ludVE?oc=5",
+       "source": "The Motley Fool",
+       "date": "2026-11-06T08:00:00+00:00"
       },
       {
-       "title": "HANetf-Gold Miners Screened R (ZSG0.MU) Seasonal returns chart",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KVzcwR3IzN0V1eDlZXzBfZ19ncFNSMWpPSU5XZmxzX0EzTWNJQnZtOHpQOHNYdFJEbGxReVJGS0hPZktpLVVNWk0yTGdiSmI1elRfLTI4TEIwRTJQaTNEUlBLY09xQQ?oc=5",
-       "source": "Yahoo Finance UK",
-       "date": "2026-11-24T12:13:49+00:00"
+       "title": "VanEck Gold Miners ETF (ASX:GDX): How Portfolio Construction Defines GDX",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU3JIVWc3MzBSUFl3WUN6b3FVVlpManZBYVRWQW1ZYzRhNl92WkJOb29MZHB5bGlwYVozUXFrVUR2T0hUazdnT0FWdUZjYTVyU1lpZmJ3UHE2LVVWZVNQbTFmWkduUXJtS1V2RW1uVkp6R05aOTZlTkdsa3E3eTRYZVhNZG5EV1ZpdHhGMVdmOFM2ZkJaLWJkbnMyMEFBMFU5cEZxLXh3?oc=5",
+       "source": "Kalkine",
+       "date": "2026-11-02T08:00:00+00:00"
       }
      ]
     },
@@ -205,10 +205,10 @@
        "date": "2026-11-29T06:08:00+00:00"
       },
       {
-       "title": "Hecla Mining director buys $107,250 in common stock By Investing.com",
-       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHROeFNsdU9qVG9uVWQ4U08yUGVTbUxKSDdkRUN2eWJVWktlZV8xbE1xODF2QThXQmROVjlYNGJzWFVIUXkzRl9KaGtQSWU0bmtranRxSzlWbmJHdVQtNjIwM09EWXhPRzZNVG9uT2lzQl9ON2UzOFVuVi1GbngxcTl1bWxGbmJnTm9zOVF1SHZxTFdseUxtb1JfWk1tcWx0dEpwSW13THhSbW5XSG5r?oc=5",
-       "source": "Investing.com Australia",
-       "date": "2026-11-26T05:15:41+00:00"
+       "title": "Precision Trading with Hecla Mining Company (HL) Risk Zones",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdTVJVWlneFpISlJZbldHeVlvaE5xVFFOOVlIeWV3S2tnXzE1M2FLMXVNWFRpZ2RkeF9WSktnNV9RMzhvaEh6aW5EMzVHaHJ2SjVHTF9fVFRoY3N6cUd6dGhmX2pFeGV4UDQ5WGNkTEFPcGtuUG1XYndHR0pfTU9qNTF1dDdFeGFuZC13dENjcU9nUW1VVTR2NG1FR21sWllha0Q2NjBSTTk2dEZPdkJxSnYwalJuWkNuSzVhUzdwaE1zUjFraDZGb2dNTFYwQzZRVEFr?oc=5",
+       "source": "Stock Traders Daily",
+       "date": "2026-11-26T15:36:02+00:00"
       }
      ]
     },
@@ -274,16 +274,16 @@
      },
      "news": [
       {
-       "title": "What Could Shape Coeur Mining (NYSE:CDE) Next Phase Of Growth?",
-       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWtPcHBvRkd3U3JuVFU0VmhEeXNLQVBzVXk1alJwRVJsV2swSnlVaHAtejF5NExiX0liWHpMSFdaRWRBaWhyby1rQWo4a3VtUy1wdkhiVzVNXzBmQ3BqZ2JOSklJTjgxMFFjclJJNUhJcG9QYUg4Ym1nSzdxVG1GNzkxVTdzNG1fX3lpMmlaTHJrSGVsaTIyS1BpQU5JMzZBVEFacFQzTlEyWkNRZUt3?oc=5",
-       "source": "Kalkine Media",
-       "date": "2026-11-23T18:32:00+00:00"
+       "title": "Coeur Mining, Inc. (CDE) stock price, news, quote and history",
+       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMcUVPbl9POXRQOEhhbjZYYXNndjZOU0dvN0d6dHdCaDd4UHlsZjYzMDFXSElaVS1USGs5NURqQlhab2ZoUjZCbkcyYjQtVk5k?oc=5",
+       "source": "Yahoo Finance UK",
+       "date": "2026-11-28T16:41:19+00:00"
       },
       {
-       "title": "BHP Group, Coeur Mining, Hecla Mining Company, Sunshine Silver Mining & Refining Company, and Companhia Sider\u00fargica Nacional shares are soaring, what you need to know",
-       "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOVndsRGVreGhyMWZXM25jS1BDWUpsblp1WXFHZ3BqSVh1UVY4LVY3MXBmVTIxNXc3N0RuVWJFV2I4dlVfbVdGcWRHaGhacDZaODBHQ19veVF5SHc1SU9ZUVFMQkduRFhDR1UtN3Jrb3JCR2xOSGZ0d1hyZi13NnRkR2FnMXZzYXlUQ1VGcE9peFRTVkl1VDJ5bnJzeVo3MnlNT0g1cFJILXVfb3V6OWNyOEN5UE5XYTNNTmNQLWtRbm5FZ05xdEZtWHZqTXJfOXptREFna0hfc0VOX0hSekhvdEs1dWNXTEtCNFVmMzVJMUlVRjhFc29VSFVYMDdob1lPSGdDTkZhcmg2bEJSOWFFZG9RZTZTdjZoaFlCMjF5RHJUY1kxRVZ2TDhvMUxUeG9rYlJwSW8zbFJiX0t3ZmU0dzhB?oc=5",
-       "source": "TradingView",
-       "date": "2026-11-23T16:20:47+00:00"
+       "title": "Coeur Mining, Inc. (CDE) Presents at NBF CEO Mining Conference - Slideshow (NYSE:CDE) 2026-11-23",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX282ektoU1VwenZ3RUhTRXFYUEV6cng0U01tVHl3cm90dVlrU3BhNHNRRWRGU3NNSkRiMnlPQ282d1owQ1ByVlJENEVWZUs0VngzU0l3anMtSlZ5UTFQOWljVjdyTE1ES3BNQlFzS09hU3AzaWJMcm9qSXpqcmFaSUc1dnhtVXl1V3FzckFHVmE2aDE3MmR1Ty1YN01feHpOZVVHYnBybVMzRUYwV0E?oc=5",
+       "source": "Seeking Alpha",
+       "date": "2026-11-23T08:31:53+00:00"
       }
      ]
     },
@@ -299,16 +299,16 @@
      },
      "news": [
       {
+       "title": "Silver Has Fallen From $121 to Near $40\u2014Which Mining Stocks Can Weather the Drop?",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNmdmN0VaZ3RNa3RpWjJ2MkZyZU05d2NYYkdQYjh6cDJaenBVdWdoUnBSdS1VWmZJblBEeVFuWVo5ak5Mdkg1NGItRE84MGtwZFoyVG80NzVjSWgxMnJLWnF4SGYzdU5vMkh2aENtN1FKenVRc2RrakxBTmlmeUJ0SFZ4ODVxemVBZXB4ZlZoTkticUE1TnFtOVZsZw?oc=5",
+       "source": "Yahoo Finance",
+       "date": "2026-11-28T14:15:00+00:00"
+      },
+      {
        "title": "First Majestic (AG) Breaks Into the Market\u2019s Winners\u2019 Circle. Here\u2019s What Propelled The Rally",
        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnJVNTVIOFV4S04yeFJ0enlacnYtWG1MTFp3VldrR3Mwc1B1QnVnM0w0bkZaQm04LWhuVnJYSllUQzhFQkxvZnR0b0RFU21HemZoMHhPV1Z2UjhSMHdPbEdHYk9oTlNOdlVxSXB0LWJ1Rl85SFlUZEh2SjgtNFNUa3dTZGhzSG9EWk9KX0FqYVVkQ3FkQUtUZ0hCWi0?oc=5",
        "source": "Yahoo Finance",
        "date": "2026-11-28T06:34:00+00:00"
-      },
-      {
-       "title": "Videos",
-       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYXJJMUdyVHFVX1ZpdG5Uc3NRcG00b1lXZGNKeEdoWmZ6Qi1SQlRoSG83d0lfalA2X00tV1pRMWNUZndSNDRqTVI3M0Y3bWpCSm9GMUdhV004NWpLU19yQjNNdDJqbHF0NmlRUzNPOC0xcE1WVkVBVXBuRExNZVRxM1dxb3J2M3hrTE5RdHBRcTNUY2UxT3hYUlV6cHgyZVZfTWVmd0V3OXpVSDZtbmNJUWJzN1g2Zld5SUNWYk1BODdIWmM?oc=5",
-       "source": "Kitco",
-       "date": "2026-11-26T11:00:00+00:00"
       }
      ]
     },
@@ -544,16 +544,16 @@
      },
      "news": [
       {
+       "title": "OpenAI Countersues Apple in Trade Secret Dispute",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Xa1djQThQanFGdjZOcDZmbW9YTzRsNjlQRU5hMjlBWUJwWWxqTURNWm91bXlUcWhoMHV6STZhWUhaOERGN2tWLWE0dV8zc05TcGhXcHFiZnZrODNUQ0ZrMjFUZ0YySzVwT0tjMHpUbw?oc=5",
+       "source": "Barron's",
+       "date": "2026-11-28T21:20:00+00:00"
+      },
+      {
        "title": "Apple Stock Isn\u2019t Just an Anti-AI Haven. It\u2019s an All-Purpose Winner.",
        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoY0J3MkhkZHA3dUJ4TmZscXl1MEVzRkhiNkROXzR4NkpyVTl6V3ZlTERJa2pJcVdnTE91YnhQRHhUbHRtRHdsTTlqMzUtVjRzRThwQ1ZKMVBfTENybVh2dnRNZUVWQTBNR1FBUEdxcHFjRkZWaEZGZA?oc=5",
        "source": "Barron's",
        "date": "2026-11-27T15:18:00+00:00"
-      },
-      {
-       "title": "Will Rising AI Capex Alter the Free Cash Flow Outlook for Apple Stock?",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGpYSlZnQmQ3ckVHZ3BOckxIRnRGUVo4dEhLdDA0TXBzMHJsa29CeVRuWlE1ZTg0Zmd3al9BcXR1b19FWXNheXhtbVg4UkZTM191U3RrZXRreVlJX2pxRG9jNnBTMUpxTlQ0OFozaWlpdFIxYXJJTFh1WG0ycUpFZWtXRERPejFwY09NdHM4RVVuemJ0?oc=5",
-       "source": "Yahoo Finance",
-       "date": "2026-11-27T12:16:00+00:00"
       }
      ]
     },
@@ -619,16 +619,16 @@
      },
      "news": [
       {
-       "title": "Alphabet Drops 15% in a Year: Buy, Sell or Hold the Stock?",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYmlnU19DWTJQamN1ak1BdVRKMk92eXFULU1vQnpqNm0wRldFX0pIeUJYeXJBZE01YWpiZTNldldmMXptRHNpVXNsdzJCSVN5Qlh0SnJ5WEd2bmZ5cXBOY3FvTEFERWZ1UFhMQ2E2MU15X0FQOVlRQXBLOEs2bTl3blpOeGtTU0I1VUNFTGNLRFJBZFpwWEE?oc=5",
+       "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzZWTzRpT2hqY0V0dzRQaUxuMG9mTEs2dl84cFc5dzhpOHBfWUtGTkE2Wi1uaU55bFc1QUdhVUdnbjd1OTk2QjZoTXhFS29MaUlkdXI3bm91d2x3Wk56UVVVUFcyQ3hDNENaZTAxRGo3Ql9wbGREbUl3VHZqZnNaY0pIdmZsUTc2aXdsY2JYcVUxQ2c1a08xd0c3QWJleGlLYlpvNUlaUC1pWUJGVFRGaHZXdw?oc=5",
        "source": "Yahoo Finance",
-       "date": "2026-11-26T13:48:00+00:00"
+       "date": "2026-11-29T09:32:02+00:00"
       },
       {
-       "title": "Why Alphabet Stock Is Down Today",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnE1Rmc4S01pai0tRUR5V0JRN2dOdllyQ1owZmlJenItaVBTWmdVb0pJZER0YkxhUnczSEF5RmdnQUV5ek9VbUxPbFFkOGlwQWZxX1hIcGtRckJORWZfa3hmMW5oR2sydUNlS1pWbXB5NVZmejVjUW5rYUJRRDlkYkk2bVE1Ry02NE0yVndsUU9lS2RqUDZXOWVn?oc=5",
+       "title": "Alphabet Stock Is Near a 52-Week Low. Here's Why I'd Buy the Dip.",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd0xpTXhRckVjdDlXcFJtQUhQdFdwVDZVbk52VEN6RlE5VkdZQ0NPM2ZEdTIxZmw3S3ZfaWVIZGNyeDZKY0UwTlZMSTFUOHdCRnRCcFIwa1JscVhfdHFBQXJ2aXQ3ZXhDRHNKZlFzZ2Y1eUo4bWo4bmdJRThOY0lGQWlZVlNicElrb1FnQmlCMFhPakdzVWln?oc=5",
        "source": "Yahoo Finance",
-       "date": "2026-11-25T19:15:01+00:00"
+       "date": "2026-11-28T16:55:02+00:00"
       }
      ]
     },
@@ -644,16 +644,16 @@
      },
      "news": [
       {
-       "title": "Billionaire Rob Citrone\u2019s Discovery Capital More Than Doubled Its Amazon Stake to $114 Million",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOTh2S1BmM2lMamJ1UU5ObndIOXFtUkp2dTduWDJaUFVTNW1PMDFsczFOdThfNUJfRkxBeTFpRU0zS1o2ektORVF5QkR3bTNhczVBZEdydjNELVoxYnR6ZFNFUXJQYkYyRzI0a1VpSk1vWTNwcWZZZEZPTjBlekw0SnJtNllzSUQ1YnV1VTZCVHBwOENaSklQckFWMWttT0VKTjFvYURiWVU4QQ?oc=5",
+       "title": "Amazon Stock And AI Infrastructure Names Investors Should Watch Now",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcHBVcmpEUm9XQjZNbVhXOW1ZTzZfLU5Kc3RqS0J0N3RTUFQzczYzZ0MxYkFoWFRFVFRTbkhEbkFMSUhlN2Q0SUY0Y3VHMDJKQXhpbkpraWlicjNSMG5IT1lOZ3V5c1FNZUdHNGRJWi13Ums5c2VVSE90UFFUc01FeC1EWC1tb2U3YmFOUnMtdndHaG16VktQV0JJcFFiX2pyVWc?oc=5",
        "source": "Yahoo Finance",
-       "date": "2026-11-28T16:29:13+00:00"
+       "date": "2026-11-29T05:11:00+00:00"
       },
       {
-       "title": "What Amazon.com (AMZN)'s UK Car Marketplace Launch Means For Shareholders",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRHA5dzBQWGtlckZQa1IxS3dzT2YtcmxXNTkxLThhYjk1T2NHRFByMmRSVS10QW43MDNxTktMdkhFX24wcWNlQ1JDNy1XbFNfY0J0dzFpYWZyTk5QNmV0Y2x5aDlzYTFhU0l4V1E5WUlINjFMYVN3ZkRoakJuWVBIQmdKdC00VFJlRmJJb1JUdWI?oc=5",
+       "title": "Amazon Has Never Paid a Dividend. That's Exactly Why I'd Own It for the Next Decade.",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV3NudDBiZmZYbUl6M2Nfc2FqV19SZXZ4RlFpQnBacVl5QzBFSy1NV3FzV214N0hyNVRfQzBjSFdwRXdicmJzNk9fLV93QkVlS01FQ2VIb2J5MU1uZEdCMUNfS1JBdHBpUF9GT0FPMkFjcmcyU3JMbkpVQ0ZEOWtybjBQSEpsMVZYUFF2dnB0Q3JfalozSE15RUkwdm5idw?oc=5",
        "source": "Yahoo Finance",
-       "date": "2026-11-27T22:12:35+00:00"
+       "date": "2026-11-28T21:00:02+00:00"
       }
      ]
     },
@@ -675,10 +675,10 @@
        "date": "2026-11-28T17:09:36+00:00"
       },
       {
-       "title": "Meta Platforms: Looking Beyond Capex, At Efficiency Gains For 2027 (Upgrade)",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcTFMZ1ZlRXQyalcxODFFdXNNZnJZRU80VThPTVRMb0R2VXdjX3E1Z3RvelpWdnJZYUJnQ1pMUS01cTZOOFhfalJ5aXFHLXg3WnlJaGtqNDAtT2dmVWpFQmNDS1BuZGh4QWpnaW5RS0RiWXBrckQ5a0tNcUM5bmV2dG5PYWZXR0lTSVdYQWZlcW5PbWxDcVY0WEJjcHZQSVN4bDNtby1oaS0zak93UC1IcjBNdi1HaXhfOENONg?oc=5",
-       "source": "Seeking Alpha",
-       "date": "2026-11-28T04:50:26+00:00"
+       "title": "Is Meta Stock a Buy as Amazon Reportedly Weighs Letting Its AI Shopping Agent Back In?",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdnd6WlR3OUtPMjF3QjdXcjRsdUdoQXBjREJWY2ZIYWZwWUp3OHpIZDRDQUU5NWdSVTd5QlUxMG1wVTZCT09EU3VrREMwZ2xTTzBkUW9kZ1ZVeE5LaGlyaENhRnlZTmkyejE0MTExd1E5M2V5YW1leUduYUctYVFKQVI3MXFRb0hXdUhZcW5Sa3JvNS12ZkFpSWFiTkJHZw?oc=5",
+       "source": "Yahoo Finance",
+       "date": "2026-11-27T11:33:02+00:00"
       }
      ]
     },
@@ -694,16 +694,16 @@
      },
      "news": [
       {
-       "title": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
-       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYnBKVXA2eEZJUVppcl9rZXVPYU1mUGtTalExQXF5cktJcndWSGxlckZGZWtheS1iZ3lUczM0bWZ4VEltNUhIZUxkMkNncmlsY0NsWXJ3SzNFV2xmcDNQRjN6WnQwY1pRQzMwTEh4LVBnNEhhNXpUOFlVT1duVndRV0VWMEpCcjhSdElmN21oNl85SjNOUndudHBlUzE?oc=5",
+       "title": "Tesla Full Self-Driving V15 Rollout: What the December Update Could Mean for TSLA Stock",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZVdVd0FwSnNqQm1nRXpDbTFQdFR5MVVOM09lc0R5QWFTWEhSLVVITndBZ1lqd0xtdFRLY0g5cmNVeEdLS1gzbDA3VHBDc0F4dmVrRjFrRndONWZvVEd5VVRhV1RKTEtETGZGZWs1U0JUb0NMWVY1VG5GS2Q3UDhPUlZPRTdmQXRnQ3BTbU9tajl1S2RsamJR?oc=5",
        "source": "Yahoo Finance",
-       "date": "2026-11-28T17:33:26+00:00"
+       "date": "2026-11-28T16:00:02+00:00"
       },
       {
-       "title": "History Says What Tesla Stock Does After Its Annual Meeting. This Year's Is Dec. 3.",
-       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOREdhSW5kSGlSYTQzWmtoaFc5cjg1TE1nQUppRzd3U2ItRWlpWVF2MVFTQ1NFb1hra0lXNWFBaDQxWUctdF9iWW92WnBaY05td21xWkp1aTFRUHhQa1N3WTVTVzZhb1loS2pLQmRYWms4Vkhsa2E2M3NiTlBadjZMdV9NOU5hSzBJQ2lCLU9ydm1IVm5sR1gtYzJIQUtGNDZNMVhfVTdCSnpMTmVVT3pBVTl6aW9XRllrSS1GcmJGcTFTdGNwRHRfQWpYeVlmMC1jTWJPZ2VuRmRuQjRockxGMmttN0FPUGdyMmozSjhZMnBhUkh1RXh0RjJR?oc=5",
-       "source": "The Globe and Mail",
-       "date": "2026-11-28T11:59:48+00:00"
+       "title": "Tesla Is Making Quiet Gains in Europe\u2014But the Bigger Payoff Could Take Years",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYjVOSm5NTzRTY2lBa0dhNmV3UFhWaTYydVU4R3FLVjFJaS1Ra0NOcmQ4T3ZVZ2JSb3g2dEozaUcxVS1tOEZOdGtUVGxiWTZhMEg5enRhQS16QVp0cmVjZktoMERDNnloZVlMODhRVkpUVDBkOE10TWxaclU0Nkc3Sm1nNTQ5SkN2RmxJbEtHZkVqR25vX1JCa1JBTEs?oc=5",
+       "source": "Yahoo Finance",
+       "date": "2026-11-28T12:35:00+00:00"
       }
      ]
     }
@@ -725,6 +725,12 @@
    "date": "2026-11-28T21:23:02+00:00"
   },
   {
+   "title": "A Recession Could Be Coming in 2027. Here's Why I'm Not Worried.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVlFjVGZvVzZJd0NGTk82ejVJRVZhbFFZWG55M0hLU2FZX0JHNm5rT2I1aW54N2hMc19UYmFvVWpOVm5tbXhWNk5iM0Z5MUd1TGhhdkExV0pBTWM4VjdraTVZblZpWFQxV0NxMnpSTWtnNDc3XzhSb0o3MEQ3ZW5uOVRabWR1VFc2VkN2OUxGRGg5eE9DVUE?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-11-28T16:35:02+00:00"
+  },
+  {
    "title": "HSBC Sees Improved Equity Market Prospects as Three Major Risks Could Ease in 2027",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUEVMNjJsVkZqcUtCcVROeFotLTdCVzNGUTB2aWdXUFhJdG9WS3BpbF9ldE9UN2lZdmVuVEZBNGpCZG4yNTdIZ2JJZUJvYTNacUVTUTNSTU03bmRMU0RpeklYeGxmRDg1bEpRY0lsdzRqRjZjTEw5ZGNNR3NVQmFFaEp3SHdYXzA1?oc=5",
    "source": "Yahoo Finance UK",
@@ -737,10 +743,22 @@
    "date": "2026-11-28T14:32:23+00:00"
   },
   {
+   "title": "The 1-Minute Market Report, November 28, 2026 (NYSEARCA:SPY)",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaXowTFUwUjhRdGdHQ0tWLXhWaGp3RW94cUNCUl9nR2V1ZElONTlwWmhMUE5jWnp0SkJwMmZMZzVtTmRZM2s2X0tMbkk4aDYyNExzaDdnaHQtajlOczROU0RsSTFGcS1fX1JkcUhnVEJoQ05xWWhXbDVFSTR5Q0dZOVQxb3NuR2c1TTdKeg?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-11-28T09:35:23+00:00"
+  },
+  {
    "title": "If A Stock Market Crash Is Coming, Warren Buffett Says This Is the Smartest Move You Can Make",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNajJfZUotekl2ZGFnbVRjU0JtMzJTLVd3RlJTakhELUl6bnZYbC1sTEpkcC1Dc19ocWFuR2UwY0hoaDk3ckQ0TU15eXFwT1RmLXctckU3UU1kekk4d3JEczlVVEJQZlZiVzM1TWFqeE5VNUY0dDJraDBpT09pVjZzUGVhRlh3bHlhdktlSTFfejlSZXRRSzlJQVF2WEZLQQ?oc=5",
    "source": "Yahoo Finance",
    "date": "2026-11-28T08:20:00+00:00"
+  },
+  {
+   "title": "Learn Why The Bull Case For Sprouts Farmers Market Stock Could Change Following Lowered Outlook",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdjJJZ0pBRzVfTlpHTDZ6UkI3MXkwMWRtS1NoWUxjaU5ENWEzaXk4VXN3bExuWG5XSjVNaWVoS2ZzNmtvbkZjTHlhUXYyUG9LY1dqMWNCaWpjTFNaX2dKa2xrODl5WW1JVmlwZ1R1UW01TUkzUFJBei1NeE1LbW85Z0VMZFYxZjB6d3d4dHpCU3FHVkpnaXQw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-11-28T08:10:35+00:00"
   },
   {
    "title": "2027 smartphone market outlook: Apple to outperform as shipments fall 5%",
@@ -759,24 +777,6 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdjI4d1FmOEhIbm1XTXlBOEx2UVFqZy14NmttRkpMMlRtYU5QZFJLS2ZIcE5MUVBHUk9RU3hhTWZnWjZOVUd3dXJXRExwU0xhclZ3LThVdVlaY09SOFgzWHFFWmV6NDNSN2x6bXl4UWhXWUlOanFpci1LTHpudVRXb1lSbkFyRUoxa2FySEVuREdGcU1jMVZlVFR4Mk4yYUpGUk5lY1RQdVZJb0ZhMko5bHVHWGJSRjY4Z0hlTlgwWmZFOVgxNWo1cmZRZXY?oc=5",
    "source": "MarketWatch",
    "date": "2026-11-27T10:32:00+00:00"
-  },
-  {
-   "title": "This 170-year historical study says \u2018major market collapse\u2019 is coming",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ya1V5N2RpM0lOMEV4VUh2LUdTMmNLY3VpdENhM3NqMF9OU3YxWlZMUm5YcVN0cE5kUVQyckNQbDhHZGtGMm9IMTRycENmYm9TVlE4cDlJZ3FjWk5MTmdJVXdYb0RvTDVHMFBLMmF0eDhISHc?oc=5",
-   "source": "CNBC",
-   "date": "2026-11-27T04:07:00+00:00"
-  },
-  {
-   "title": "Treasurer Jim Chalmers rejects recession fears but says Aussie economy faces 'very serious moment'",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOGItV2pEaDlNWU9TZkx5M1ZCaTlpV1RsUmNuMFRnTkdTM1F0c2FuMVNPOWEyWVJpbnk1OUxLOXNna1BVUzJFeV93N0dRS1FfNTBJWmQ2bGttX2ZuN1JxaHVPY29zOXZfa0g4cWg3YlplNmExaE9tb3FPQWxaZENPWWs5XzBseWw4dTJUZmdVVjBMVzV1VExyTWVsMkhJLWltYk9XczRhNDI5amtwODVWb01ZekJxVmRNQWU1RF95TTFsNWFaTV82YVFac19LclhfTDV1Z3hyN0l4ckFEcWc?oc=5",
-   "source": "Yahoo Finance Australia",
-   "date": "2026-11-24T23:01:29+00:00"
-  },
-  {
-   "title": "Economic Momentum Remains Firm, Though Signs Of Cooling Are Emerging",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1BrTXR5T1FSNGpFVmoxVVE2M3FLUUNzVVFsNmZOR3RXcndhWko1TFQzRzRPQ25KckpGbVc5MHM5QVJRYlhkcUt3ZF8xVkFDZDdBc1NRUUFEYjVCOFFBNTZQV3cxQnNzQllJVFhnZWktbEY5ZXV2VkpSNlRhWUZPbm5uY0RsLTNJRS1iTXVtTUExdGN0bTRxd3NYd2VaWkM5X01jdnh6QU9GZlM0?oc=5",
-   "source": "Seeking Alpha",
-   "date": "2026-11-24T19:30:00+00:00"
   },
   {
    "title": "Nordic Mining ASA Placed in Oslo B\u00f8rs Recovery Box",
