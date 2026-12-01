@@ -1,19 +1,19 @@
 {
- "updated": "2026-11-30T15:54:03.808293+00:00",
- "usdnok": 9.834039688110352,
+ "updated": "2026-12-01T06:37:12.316345+00:00",
+ "usdnok": 9.79955005645752,
  "btc": {
-  "price": 58730.23828125,
+  "price": 60311.23828125,
   "prev": 59959.484375,
-  "chg": -2.0501278597761408,
+  "chg": 0.586652653732056,
   "currency": "USD",
-  "asof": "2026-11-30T00:00:00+00:00"
+  "asof": "2026-12-01T00:00:00+00:00"
  },
  "silver": {
-  "price": 43.189998626708984,
-  "prev": 43.16699981689453,
-  "chg": 0.053278684902835494,
+  "price": 43.68000030517578,
+  "prev": 42.917999267578125,
+  "chg": 1.7754812680033316,
   "currency": "USD",
-  "asof": "2026-11-30T00:00:00-05:00"
+  "asof": "2026-12-01T00:00:00-05:00"
  },
  "sections": [
   {
@@ -24,9 +24,9 @@
      "symbol": "KOG.OL",
      "name": "Kongsberg Gruppen",
      "quote": {
-      "price": 363.70001220703125,
-      "prev": 356.29998779296875,
-      "chg": 2.0769084107750135,
+      "price": 363.7,
+      "prev": 356.1000061035156,
+      "chg": 2.1342302067456576,
       "currency": "NOK",
       "asof": "2026-11-30T00:00:00+01:00"
      },
@@ -50,10 +50,10 @@
        "date": "2026-11-26T21:32:28+00:00"
       },
       {
-       "title": "Kongsberg Gruppen (OB:KOG) Stock Forecast & Analyst Predictions",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPczBYT2c3eDhYYUZhdlFkZUR1VUpZeEs4U2lGZTIzaWFLdFYtb29YRHgzVlQyT3lYQ3Itd1gxdzFsaVUtMHFwYWtZRXRISVZaeWdoc0VsT05lVG9FNjEtNkp4djR2cGdTbEJsSjNrclJfUXJQeld1enBQY3RUaFA1bU5ndmpUMlNCaUR4RA?oc=5",
-       "source": "Simply Wall St",
-       "date": "2026-11-23T08:00:00+00:00"
+       "title": "Kongsberg Gruppen And 2 Other Autonomous Vehicle Stocks",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbG5YbURaREdHRnJLUURuWHlUNXBLcURBSzgzMnM5cU52bzB2TTFlaFNfMWcwNk1fRzhsdVFkQVBTX0gzVEtoV21rTTNhSDFuSkNIaXNlcWh3WW5zZ1pJY09wRngxRHFyWWNvLVVTMDRTb1RTeFV2clR5LVJabFQ4X0x4RVpLejl6MEZHbWZ2R0F4RlBub25nRXNna2lDUXdoTGc?oc=5",
+       "source": "Yahoo Finance",
+       "date": "2026-11-19T08:00:00+00:00"
       }
      ]
     },
@@ -61,9 +61,9 @@
      "symbol": "KMAR.OL",
      "name": "Kongsberg Maritime",
      "quote": {
-      "price": 57.599998474121094,
-      "prev": 56.15999984741211,
-      "chg": 2.5641001257505236,
+      "price": 57.6,
+      "prev": 56.279998779296875,
+      "chg": 2.3454179981053924,
       "currency": "NOK",
       "asof": "2026-11-30T00:00:00+01:00"
      },
@@ -75,22 +75,22 @@
        "date": "2026-11-27T17:54:53+00:00"
       },
       {
-       "title": "Thales UK, Kongsberg Develop Uncrewed Submarine Hunter for Royal Navy",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVTI5aEVrd3lVSkFkcE9oUWUzUWpiWERreE5MSlNMTUlQTGtkbWZ5alpadDJjV2lNbzdIU2dvREltSGdCa3p5T1hiTXhtZnRaTDUtU2NYX1pNYnFLdXVqRUV6VURMREdtZU9laDNxbVhPWE13TlFpcEFtcWJSQnRpTtIBhgFBVV95cUxQdk9ORGVYNXVONDlkb2tqbWpYMnljYUEwM2laYXVDNFJnbTUyYTN6R2hCZmF5NFdjalRBRVBMdHVTTkdjWW40NDJwVll4Mjc3dF96MXpGMTl1eGJqVUx5TTUyYlYzeWp5NlBVZXZaSThZODFkcmJpamRoM1h2dGN6NHByS1A1Zw?oc=5",
-       "source": "The Defense Post",
-       "date": "2026-11-12T08:00:00+00:00"
+       "title": "Birkenhead\u2019s Cammell Laird to build new generation of \u2018submarine hunters\u2019",
+       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcTdEdlhoLTVyYmxJbjZsdDhKcFRwckVHM0FLdTBoT1ZHS2c2akYyUGVucC12V2IzbEhRTVNpLTlqNU81Z2ljNkVQZGxHblhDUUlPeDIxVEI0dnBmbUhZZXpjNUd1Zm9DZXdIVHhPUEVKTFM4NUV0ZEZ2UkotcElLcUVhVkZmbGhjdUg2c0FlTFUtMnpjanJKelZJM1RNd19hQ2RDZWNvdEc5aGlva2EwbmxIWFdRSkF4WXpSV0s3alNqOVVTNXRQQlM2ZGtoNC1HQlVNVGhuQmN4S1RjQnJvbzZTUlBTV2s?oc=5",
+       "source": "TheBusinessDesk.com",
+       "date": "2026-11-17T08:00:00+00:00"
       },
       {
-       "title": "Balaena, Kongsberg Team Up to Bring Arctic Hunter USV to Royal Navy",
-       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53c0xRbnQ5dEI5SGZMZW55X1FzaV90eEUyN2x6YWxNa0JxNEFHQ0xkajl6WklfekJhczd2TGJJRE4zV0o1LWtXZ1ZRYjRfVzFnalBVeVJFek0yQXFHWVRkWDBMczN0cFR2a0lNWjA0WHlHUURPSWROTEp0VG1sVlE?oc=5",
-       "source": "Marine News Magazine",
-       "date": "2026-11-11T08:00:00+00:00"
+       "title": "Birkenhead shipyard lined up to build Arctic Hunter uncrewed sub-hunting ships",
+       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRTBucU5XZlNlUFlnWnZiOVdCX3JRUG1ZUlRaUjlwQ0VCMUcwNllVUkx3RWZ2V3N4RE1aX0NnWHlRa1Zlc2pnYldiUVptZDdNcWZVWUpiUTg5VG1wT2FKRUF4WHpuaHRHYy1CLTg3bEkwQTRPVU1vYmE0MmQxd0V2U2I3RGJSVVRDcFZyMTBDR0dtdHlxbWpvQ0tWVTk1U204TnVVZGJESGFBV0JHSEY0ZGoxV2w2YllMY1ZYOE54YzFCN3FCTXF6UmxB?oc=5",
+       "source": "Wirral Today",
+       "date": "2026-11-17T08:00:00+00:00"
       },
       {
-       "title": "Thales and Kongsberg join forces on Royal Navy\u2019s Type 92 USV",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ21HWktNRnAzdl9Qa2U0OWFVZzd6a0xoS3U3ZlBxc2tkNVI2T29EMDFRZE5WNGFfeTB6TGQweTFvekQ3S2lTN29vaWNKTXozUDZ3RXpYY05kMFE3c2hvbWw2OXNEdGxDaGpzSG9lT2xpRG1TTWFzeXgxbzAtR1hnV2otT21qRm1tRGRRR0twZXc5aGxTN0l5U1pHLVBBdw?oc=5",
-       "source": "NavalToday",
-       "date": "2026-11-11T08:00:00+00:00"
+       "title": "Kongsberg proposes converting fishing trawlers into unmanned submarine-hunting vessels for Royal Navy",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeTdHWTNKT0ZkeHNEZEpoSmdnRnhvS3M3TjZwVDdiR2ltSGt1TVRpZTduc2lfTHM1Z0dEUjRzSWpDX0NWWFhKRE5kanhwcjNDcmNkWlVuMzlpeG9LeE1OOTNmSUNoREw4dEtlczgzb3hobVpVLWhsOWFIRk1ETXFQYVloNVhic21WY2JLSGlOWjhIUQ?oc=5",
+       "source": "Mezha.net",
+       "date": "2026-11-16T08:00:00+00:00"
       }
      ]
     }
@@ -104,9 +104,9 @@
      "symbol": "G2X.DE",
      "name": "VanEck Gold Miners UCITS ETF",
      "quote": {
-      "price": 81.37000274658203,
-      "prev": 80.58000183105469,
-      "chg": 0.9803932707567631,
+      "price": 81.4,
+      "prev": 80.33000183105469,
+      "chg": 1.3320031676280486,
       "currency": "EUR",
       "asof": "2026-11-30T00:00:00+01:00"
      },
@@ -124,16 +124,16 @@
        "date": "2026-11-26T06:32:00+00:00"
       },
       {
+       "title": "GDX ETF Price Forecast \u2014 GDX ($71.90) $80 Upside Target on $1,650/oz Miner Margins After Gold Crash",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc3VZTVpTeF9SQnJldnFkWVZiZXlfX0ZJeEFteVp3bTFXZk5ieWNGLVNncmJMTkpJWXhEQktqSER3amVWZVdacUNNN0wxZFdjZVBMaGJhOHAycElOOFVEMGdtTUY3SmJpMVFjV2lkeENhTGFhN0E1M0hCNWhGN1NsNFdRZFlURlBMNFIybFB0UW1lUWExbGZLaTJDSnB0cTlpOEJGTFlUVE5raUsxYnNpUTFUb05HWEJlZ2FJUw?oc=5",
+       "source": "TradingNEWS",
+       "date": "2026-11-24T22:10:30+00:00"
+      },
+      {
        "title": "VanEck Gold Miners ETF (Derivatives) Price Today in Turkey | GDX to TRY | GDX/TRY Live Price",
        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hTFV6em53WEY5SS0xazFtZldyTm5DZ2JIWkdtcDM2Z254QnRZQ0hhUlNDdHdVYlJYam1veVY5cHItQW5SdDFCdDdsckhfTl9EVjltQ1VGWGxQWTc4ZHY4VTdJRlZpZHJiUFFSdklTTnhVRE9sdEJBaQ?oc=5",
        "source": "Binance",
        "date": "2026-11-24T20:55:00+00:00"
-      },
-      {
-       "title": "GDX Top Holdings List & Exposure (VanEck Gold Miners ETF)",
-       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YMzVZNnpsdEZ6YlNHbkFFNmwzZFpLQlZuUEZtU0FiWmRlVE1lWXlsUVlaSHk1REVoSDVIYmJ4NUlXcHh0cGdtQkg4ekVMNzZ6NUJlWXdYZlRVWFJXNTlLZTNiQXVjbms?oc=5",
-       "source": "MarketBeat",
-       "date": "2026-11-24T08:00:00+00:00"
       }
      ]
     },
@@ -141,9 +141,9 @@
      "symbol": "2B76.DE",
      "name": "iShares Automation & Robotics UCITS ETF",
      "quote": {
-      "price": 17.06999969482422,
-      "prev": 16.697999954223633,
-      "chg": 2.2278101666091565,
+      "price": 17.094,
+      "prev": 16.65999984741211,
+      "chg": 2.6050429565598554,
       "currency": "EUR",
       "asof": "2026-11-30T00:00:00+01:00"
      },
@@ -172,11 +172,11 @@
      "symbol": "0P0001IMY8.F",
      "name": "AuAg Silver Bullet B",
      "quote": {
-      "price": 29.90999984741211,
-      "prev": 29.030000686645508,
-      "chg": 3.031343919917373,
+      "price": 32.880001068115234,
+      "prev": 29.90999984741211,
+      "chg": 9.929793500016014,
       "currency": "EUR",
-      "asof": "2026-11-25T00:00:00+01:00"
+      "asof": "2026-11-27T00:00:00+01:00"
      },
      "news": [
       {
@@ -197,9 +197,9 @@
      "symbol": "HL",
      "name": "Hecla Mining",
      "quote": {
-      "price": 12.139900207519531,
+      "price": 12.279999732971191,
       "prev": 12.119999885559082,
-      "chg": 0.1641940771316408,
+      "chg": 1.3201307666904194,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
@@ -211,10 +211,10 @@
        "date": "2026-11-29T06:08:00+00:00"
       },
       {
-       "title": "Hecla Mining (NYSE:HL) Sinks to a 52-Week Low as Silver and Gold Miners Slide",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWjdtd1R4SmJMd2xpNlotdTRybXdTWG5qTVRhOFlvSEVreWg0T2h2THRwYUVwS2ZDUWpPRUJNX09oY3J6NlBMVzk2dWktUm5iSHo1NVhxOFBkMk1uNUlEbERNNjVLR1o4eDNsU3AtZW13MGlNZ2ZPelBXdjZkbTBPR2xyX25sUkRqT3RWaWhKQ1BYaXZjdHdNV281VDJ3cC1vR015aGZSaEhnQQ?oc=5",
-       "source": "kalkine.com",
-       "date": "2026-11-27T13:03:00+00:00"
+       "title": "Will Hecla Mining (NYSE:HL) Find Support In Its Fundamentals?",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeFl4U09qZXNBSzNsZEtRSXAwU1RtZGxmaHdybWpKVjBxbEYxcDBjd21VY0k0Z04yd1RMN1lMMXpLalhrOXl6SWJvMlQ4cGJWYzVLVWdlaTBGSWZBOXdMV2h1ZTZOdGc5OHZvbGpacDBVNzFwZ1RHMTFZUHV3S25KdVpncjRXVUxEbDhaVExiOHRnZ1U3VURYZG1JVDRsNUtBU3play1DTTBBZjNVWlE?oc=5",
+       "source": "Kalkine Media",
+       "date": "2026-11-26T18:43:00+00:00"
       }
      ]
     },
@@ -222,24 +222,24 @@
      "symbol": "HYMC",
      "name": "Hycroft Mining",
      "quote": {
-      "price": 15.84000015258789,
+      "price": 16.65999984741211,
       "prev": 15.770000457763672,
-      "chg": 0.44387883825176555,
+      "chg": 5.64362310598594,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
      "news": [
       {
-       "title": "T-Mobile Offers Over $1,000 in Black Friday Savings",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSWwzTmtSUlRQMEY5YXZTY1lPM085Qm9zbGNxWnhaZkZXMkRENVNINnJOZHowNGdVdktpZV8yUFZXRjE3M3FGNktvOGFROXMydmstVU9kckphcjhST0cwWHo4VEh6ZE1paGl0c3R2aEpaZFhqSVRkZm45bzRjMmFMSzExT2dTVUNl?oc=5",
-       "source": "Wisevoter",
-       "date": "2026-11-27T17:32:09+00:00"
+       "title": "Hycroft Mining Holding Corporation (R5A.DE) latest press releases and corporate news",
+       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhUm5jM2FYNG1SV09yaW04YjBGY0NudzVRX19EMUwxYlhuaTBGYzJGbVlZN0tVNVMteVZjRlZ0MnZSeUxYdHozbHNsamtWQWUxMGlhc01VMDdzRGVLeHdCbmN2RXZEQlZM?oc=5",
+       "source": "Yahoo Finance Australia",
+       "date": "2026-11-26T08:09:23+00:00"
       },
       {
-       "title": "Hycroft Mining Stock Surges as Gold and Silver Rebound: What's Happening?",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbzRJdUFZLWhWdTlaSXJlTkFRQ2UwX2g3bWJwWDFPTjJoVU1WYlI0LVhqM3pYbm1DTlVpMXFaRERZTkJWa1dVelU3dGlUYjlUeGFSelVRa2hUZTU5LXhkX3Nsck53MmROaFpXd0xjMUl0MVJObUpocTdtNnRtVGpVQVBhU21xSWc0d2Q3ejBTczJTQVdmUWw0WEMyTWVZODI0VVVNZUtZQl84UjFoVjdHNFE4eDNWRVpxbDNzeDUxb1JhLU01czg1UXlldw?oc=5",
-       "source": "Benzinga",
-       "date": "2026-11-27T16:56:37+00:00"
+       "title": "Harmony Gold Mining Company, Newmont, Pan American Silver, Aura Minerals, and Hycroft Mining Holding shares plummet, what you need to know",
+       "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPZldLUW1JQ1Y4THB1S0k3eTRfa3lIeUtGcEJTaUJHdnBVQTN2NFAxR1lfdlFFZ1hlc1RzQXpYZHpSdGloQUZSbU1rSVItb3FhcVRvLVNRMUduLXN3bEV2VUg1UVdLUTl0ZmE2Nm9VRjkwNFVHcnpNMWRCc1JadndJNFBCUFVJdGZWZ3p4ZEI2UHVhZGpqdDlxeUVYT3hkMUFGWmdSTWVab2pEb2d0Mk5PT3JlSUppZ213NnhaZERaczBtVHk3VzlJNG4yOUg3NnphMV9McGdfTnJITUVCXy1hRWc5Vy1jdHhKRzdHdlVDZVpvRnY4OTBfUjdubHZma0dBYml6MHNCeTl6V3pIT2d1d0dNVUp5a25UUjBjVndzakpIT0VHOFFwR1JUWDVSeGZSWERQN2kyZ1luR1prcFE?oc=5",
+       "source": "The Globe and Mail",
+       "date": "2026-11-18T08:00:00+00:00"
       }
      ]
     },
@@ -247,9 +247,9 @@
      "symbol": "ASM",
      "name": "Avino Silver & Gold",
      "quote": {
-      "price": 4.045000076293945,
+      "price": 4.03000020980835,
       "prev": 4.110000133514404,
-      "chg": -1.581509856664609,
+      "chg": -1.9464700999327622,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
@@ -261,10 +261,10 @@
        "date": "2026-11-23T23:17:56+00:00"
       },
       {
-       "title": "Avino Silver & Gold: Add To Watchlist For Now, But Await Higher Production Into 2028 (ASM)",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeDdhRjVOQWpZdXBjTDVGZV9UcXVfTC1WekFZVlJ5MzlnLXVuMTRuMXo5WXdQa3FPYlJDUG0wOElSUmdUNElxSG5paU44T2dQblZ6a05Wd2ROaVRHb1d4c0Q1UnU3VEM1YTNDZUNlQ1JTMjA4WWJ6eVdwY3duQTc3OHMxSng1VDRUZUluSnN6WHY2UjdBWjVZby1PUkpKLTVSWTFDMUJpYlQ1REtkZUZRbE9CRkRWdW40emlHdlVWcXhmLWxQSEt4Nw?oc=5",
+       "title": "Avino Silver & Gold Mines: Major Organic Growth Pipeline Remains Underappreciated (ASM)",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZmNWRkFyRkZLTjRabDQ0TU1tX2cxMFotbzBzUXJGY0pubV9lbktzNExvUkRRX3Vwc18tdWhkT1ZhdEdLRDFOOXJnRmNXNndqVmVlTFFRTjB1V3VwUU1kTjR5T2RNM0tONjdST2R0TU5tVUp1djdqdHBULUJpM2V4aXJjWFRBelczdlpIbmtNdDNxWldQOENCTzI2WlRkOVVVYWZ6NXNlU3paYUpLTld2SVJlY3YzUDlfOTdvRjBud1Q?oc=5",
        "source": "Seeking Alpha",
-       "date": "2026-11-19T08:00:00+00:00"
+       "date": "2026-11-18T08:00:00+00:00"
       }
      ]
     },
@@ -272,9 +272,9 @@
      "symbol": "CDE",
      "name": "Coeur Mining",
      "quote": {
-      "price": 12.670000076293945,
-      "prev": 12.760000228881836,
-      "chg": -0.7053303367830499,
+      "price": 12.829999923706055,
+      "prev": 12.739999771118164,
+      "chg": 0.7064376311208598,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
@@ -286,10 +286,10 @@
        "date": "2026-11-29T04:07:27+00:00"
       },
       {
-       "title": "Coeur Mining Inc (CDE) Shares Surge 5.0% -- What GF Score of 83 Tells Investors",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWEJ5emNDamdIcHNFUS0tYTVUbjdJOFZ3eEdwTGZqNHA4OGFzYWI3aEliSDFSQnluVVQwanJoSUxVcHhhTUpYUlVxWnQySjN4X250NzdPTk9LTXlwb0h4NnFCTXpUR2ptdFhoYTVjeTdPc3M4TWNJM29RSmhaVGdfVXJXdUgyQ2djX2VxZmRzdjU2R054amxGSDJsbHBRdWVVaGdNRDBkSlFMZGpMYlczRA?oc=5",
-       "source": "GuruFocus",
-       "date": "2026-11-25T22:44:17+00:00"
+       "title": "How Is a Larger Portfolio Reshaping Coeur Mining (NYSE:CDE) Results?",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTy10ekJMVUJwZi1tMW5vQWNRT2pCdjlUSnpjNDBySUxGLXI3M1ZpWFFyZjFHUFMyRVZvXzNDcm1DeHJkLWNCV002a2JiV1lVcVdIdndwajVYQmZNdzJmRUhRMER6Qk96dzZaUGdwUUFnQ1RNT24yUTdnTGdDaFRiY0tNYmlScXAxcGFQd00tTEFLbHk1d1c2LXJtd0prWTdXZ1FDdDRjMA?oc=5",
+       "source": "Kalkine Media",
+       "date": "2026-11-26T12:08:00+00:00"
       }
      ]
     },
@@ -297,9 +297,9 @@
      "symbol": "AG.TO",
      "name": "First Majestic Silver",
      "quote": {
-      "price": 17.424999237060547,
+      "price": 17.479999542236328,
       "prev": 17.479999542236328,
-      "chg": -0.3146470630212894,
+      "chg": 0.0,
       "currency": "CAD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
@@ -308,7 +308,7 @@
        "title": "First Majestic Silver Corp. (AG) stock price, news, quote and history",
        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlUHQwTGRGTHlROWp0bjJCdXRWUmRDZ2hmOG5aWGZzMlZ1UVhsSVkwQWVKYVVGeWpVUUZNREI4TEs0TThtV2pST3NtaG52Zmc?oc=5",
        "source": "Yahoo Finance UK",
-       "date": "2026-11-28T11:07:51+00:00"
+       "date": "2026-11-29T19:07:36+00:00"
       },
       {
        "title": "First Majestic (AG) Breaks Into the Market\u2019s Winners\u2019 Circle. Here\u2019s What Propelled The Rally",
@@ -322,9 +322,9 @@
      "symbol": "DEF.V",
      "name": "Defiance Silver",
      "quote": {
-      "price": 0.10000000149011612,
+      "price": 0.10999999940395355,
       "prev": 0.10000000149011612,
-      "chg": 0.0,
+      "chg": 9.999997764825853,
       "currency": "CAD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
@@ -347,24 +347,24 @@
      "symbol": "GRSL.V",
      "name": "GR Silver Mining",
      "quote": {
-      "price": 0.23499999940395355,
+      "price": 0.24,
       "prev": 0.2549999952316284,
-      "chg": -7.843135765358711,
+      "chg": -5.882351181223844,
       "currency": "CAD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
      "news": [
       {
-       "title": "GR Silver Unlocks High-Grade Silver Continuity at San Marcial",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOclpEZkVVem1UTVAtSTYtOXhhdHVURzMyWkFSRXhZLTNQNmFVLTg5WG1xdWpqODl1RTY1cGQ0Z2lhT09uUHkxTTR3aUU1c2NKUUszUy10RGNnZ0lJLTA2aFItMENqMkliU05wWVZKNHl0cTRVZERPb2ZkdkR5cXRJanItQ05tUElPUWtqSThvdENiUDlFVG95alJobUNxdmM?oc=5",
-       "source": "Mexico Business News",
-       "date": "2026-11-12T16:11:37+00:00"
-      },
-      {
        "title": "Silver Innovations Could Open New Markets for Mining Investment",
        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQng2eTk5NlJfYnhrMXN1OXZWM00xa2ZicEwwX2g0M2psVDVPRThtb01weEIzbGlOby1YWmRnQndhc095YWR6TWRzZTFHV0tQSU5vNmVjcjRueXVycW5abDAtYjdLOXA2ZTFYbE13MmszWkpuMTkwVWlJWUVLeVI4Q1hTRzdXMVpmS0V1OUM1UlBFcWoyMWR3UVFsTm4wUEU?oc=5",
        "source": "Crux Investor",
        "date": "2026-11-03T08:00:00+00:00"
+      },
+      {
+       "title": "Santacruz Silver Mining Ltd. (SCZ.TO) stock price, news, quote and history",
+       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55SEtXTDIyM1VsT2RLTTY1c1NiYWZkYndOTUxsd2dyTDc5Q0JvZVR5ZDVUdWtaZjItYXh4b1FFQ3k2TzZ2T0VuYlpWcC12LXZCTVpFdw?oc=5",
+       "source": "Yahoo Finance Australia",
+       "date": "2026-11-02T22:58:52+00:00"
       }
      ]
     },
@@ -372,9 +372,9 @@
      "symbol": "GSVR.V",
      "name": "Guanajuato Silver",
      "quote": {
-      "price": 0.23999999463558197,
+      "price": 0.25,
       "prev": 0.25,
-      "chg": -4.000002145767212,
+      "chg": 0.0,
       "currency": "CAD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
@@ -411,10 +411,10 @@
        "date": "2026-11-29T17:13:14+00:00"
       },
       {
-       "title": "Silver X files Nueva Recuperada resource report",
-       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53MU1iR2I0aDRjNV81QzJZSzY0YUJQcU1TTGhESTNOeE1qQVhYNndKVDY5eEk4dG8yT25CMmlDUm1oV3Z1OHFwNXc0TEJwRnBwNFJqeWlJRVBRaTE2SGM5aE5fcE9VNkN1dTlyWGE0NVNINExCU3FoQ3d3?oc=5",
-       "source": "Mining.com.au",
-       "date": "2026-11-02T08:00:00+00:00"
+       "title": "Silver X Reports Third Quarter 2026 Results and Provides Nueva Recuperada Expansion Update",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDNyd192VzdNMkQycmVoQXdqb1U0TWRESTZzZ3o2d2xzVHRNWmRvSzl0QU1fbzk2NDBvamVwMkt4ZWpyZmQ3QzEwWFpyWDlqTS11Wlppd3NQNnRVT0s3NlpFZDhZVERQWFZYVHJ3aUViRzdDcFJmZTNoMXZJc05DaFFjbVJkZUFMb3UtUGhjNXpRZy1fUm9jaVhSenc4X29KX3c?oc=5",
+       "source": "Yahoo Finance",
+       "date": "2026-11-26T12:30:00+00:00"
       }
      ]
     }
@@ -428,9 +428,9 @@
      "symbol": "^GSPC",
      "name": "S&P 500",
      "quote": {
-      "price": 7332.81982421875,
+      "price": 7344.72998046875,
       "prev": 7297.490234375,
-      "chg": 0.484133430933964,
+      "chg": 0.6473423680819268,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
@@ -440,9 +440,9 @@
      "symbol": "^IXIC",
      "name": "Nasdaq Composite",
      "quote": {
-      "price": 24364.306640625,
+      "price": 24479.2109375,
       "prev": 24129.5,
-      "chg": 0.9731102618164567,
+      "chg": 1.4493086781740105,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
@@ -452,9 +452,9 @@
      "symbol": "^DJI",
      "name": "Dow Jones",
      "quote": {
-      "price": 50883.98046875,
+      "price": 50823.73046875,
       "prev": 50774.94140625,
-      "chg": 0.2147497554503941,
+      "chg": 0.09608886026994945,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
@@ -476,9 +476,9 @@
      "symbol": "^GDAXI",
      "name": "DAX",
      "quote": {
-      "price": 25418.599609375,
+      "price": 25373.6796875,
       "prev": 25441.240234375,
-      "chg": -0.08899182898092217,
+      "chg": -0.2655552412249018,
       "currency": "EUR",
       "asof": "2026-11-30T00:00:00+01:00"
      },
@@ -488,9 +488,9 @@
      "symbol": "^VIX",
      "name": "VIX volatility",
      "quote": {
-      "price": 23.34000015258789,
+      "price": 21.959999084472656,
       "prev": 23.809999465942383,
-      "chg": -1.9739576812119464,
+      "chg": -7.76984637952618,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-06:00"
      },
@@ -500,11 +500,11 @@
      "symbol": "GC=F",
      "name": "Gold (USD/oz)",
      "quote": {
-      "price": 3660.5,
-      "prev": 3639.60009765625,
-      "chg": 0.5742362287881164,
+      "price": 3661.199951171875,
+      "prev": 3665.800048828125,
+      "chg": -0.1254868676681009,
       "currency": "USD",
-      "asof": "2026-11-30T00:00:00-05:00"
+      "asof": "2026-12-01T00:00:00-05:00"
      },
      "news": null
     },
@@ -512,9 +512,9 @@
      "symbol": "^TNX",
      "name": "US 10-year yield (%)",
      "quote": {
-      "price": 4.97599983215332,
+      "price": 4.922999858856201,
       "prev": 4.935999870300293,
-      "chg": 0.8103720199367448,
+      "chg": -0.2633713894992673,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-06:00"
      },
@@ -524,11 +524,11 @@
      "symbol": "USDNOK=X",
      "name": "USD/NOK",
      "quote": {
-      "price": 9.834039688110352,
-      "prev": 9.756170272827148,
-      "chg": 0.7981555580275579,
+      "price": 9.79955005645752,
+      "prev": 9.807239532470703,
+      "chg": -0.0784061201699493,
       "currency": "NOK",
-      "asof": "2026-11-30T00:00:00+00:00"
+      "asof": "2026-12-01T00:00:00+00:00"
      },
      "news": null
     }
@@ -542,24 +542,24 @@
      "symbol": "AAPL",
      "name": "Apple",
      "quote": {
-      "price": 355.82501220703125,
+      "price": 354.0,
       "prev": 358.5400085449219,
-      "chg": -0.7572366467298863,
+      "chg": -1.2662487969883118,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
      "news": [
       {
-       "title": "Apple\u2019s COO Has Now Filed to Sell $39 Million of Stock in 3 Days",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNEg4cG93OUhxTUYtTHBxX09LckVNTkJzV1R6UE5HY2R3eFNoN1BiNTBZMXpHZk9CYzdwbUFBRlhla1Q3cjNKcWVCZlFDUF80OWFkZHN3d0JKOHNaN3BQRWY1Tk1JZkM2blR5M0toQ2JFVW9GT21GTkNjRVk4dWJ4Q3MyZXQ5RzBvZUJvQ3dreEg4RUU?oc=5",
-       "source": "Yahoo Finance",
-       "date": "2026-11-28T12:18:37+00:00"
+       "title": "Apple COO Sabih Khan sells $38.8M in company stock",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnAwTXlFTXN6QmU4b21oNnY5ODRCaV9KbHg2Wm51S3Q4MHo4a3lGaFpxVFRJdUpxWkRfUGhqTTh6MUt3ZVdkWktJRVVReUZVT1pxUGsteVQ3NldyMnJSWWl2RGttVF96cVJSNGh3bExfMDlaWHdjbXJ6WDRGc2gzcV9LT19XNFJoR3VaTGZGbTdRUllYVEhoelA0N0I0dk1VOG5BUGRqTjVqblI5RnJhRlQ0RQ?oc=5",
+       "source": "Investing.com",
+       "date": "2026-12-01T00:16:34+00:00"
       },
       {
-       "title": "Apple Is Beating the Rest of the \"Magnificent Seven\" in 2026. Can It Do It Again in 2027?",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRTBTNnlaTUxrQ3ZSNlRCUUNuT1VXTEhVamdsdHVuRkZUNFhYNGtwZWtmLXBOOHNuSXZWd3ppcVd4TlV3X1VCWUlNZ1IxTzZqbDFmUXRoUnZteVlLMmtuUUwzWFVlMkRJTVktN3lfMjdGOW9JNk5aaS1DSHVKZUd2Sl9xa0pTTEp6V0EwczYycnN5SDNDMUE3bFVvTjlkVXFfUjdB?oc=5",
-       "source": "Yahoo Finance",
-       "date": "2026-11-28T01:19:00+00:00"
+       "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 7 Pick.",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNanpNc3RZSGhPQTh5QlNDMmhCaWhuUFU2Y3hpZm15U0F0MzFhanlETXZHVi1NTnRYMXVRbmgtME1scko4cnZWVUNYcVZZTERoOFZNTERrU3Q0VnVVVUlMNzdfWXZiMEw0QnVZN3R6enY5S0JMUnV5TGw5eU1IU3Zrbnd6Unp1TzJPR3JGeGJ5VFhTTEExZXhmTnh1R2lOZkZvclM5RlVmajh2bnExNTc5SHE1eDlsMnhRdTlWWA?oc=5",
+       "source": "The Motley Fool",
+       "date": "2026-11-30T21:45:02+00:00"
       }
      ]
     },
@@ -567,9 +567,9 @@
      "symbol": "MSFT",
      "name": "Microsoft",
      "quote": {
-      "price": 494.75,
+      "price": 487.20001220703125,
       "prev": 492.8500061035156,
-      "chg": 0.3855115903326878,
+      "chg": -1.1463921733821936,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
@@ -578,7 +578,7 @@
        "title": "Amazon Challenges Microsoft With Document, Spreadsheet Apps",
        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTnFZNVIyUUt3dF9lQzhBdUZ2RkdsMDd3UVduUVI4QnRadjlxMThnam1XTHpwbFZKWi1sUl9jZEVBQXQ5bWFwVFZvNGxjREZCdUFYdDA5WFRBdnhNczF3Q0E2V0JBbEk0Tm5rUlV1NFo0M3ZwemRpbXV5aWE1MGFZb0wzc1kza1g0eDFOaWczY19sZlctS21ETTJUdXRIT2JMSFJUc2V5ZElJZnh0bGc?oc=5",
        "source": "Yahoo Finance",
-       "date": "2026-11-30T08:01:00+00:00"
+       "date": "2026-11-30T11:16:02+00:00"
       },
       {
        "title": "Tech Stock Sell-Off: Down 13%, Is Microsoft a Buy Now?",
@@ -592,24 +592,24 @@
      "symbol": "NVDA",
      "name": "Nvidia",
      "quote": {
-      "price": 149.36500549316406,
+      "price": 152.5500030517578,
       "prev": 150.49000549316406,
-      "chg": -0.7475579499869878,
+      "chg": 1.3688600461160272,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
      "news": [
       {
-       "title": "Yaki: Nvidia's stock will be impacted, if Jensen pleads the 5th",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRTFoZ05SeEFMbU9mdFRBdGNHOE5KS00tb0dsLTI2eUIzQVZ1d3lXSW1jbnJrLU5tNmd3RnMyNFc4MnR2dVhwWnprd0hFYkl3ZmlFVUY0cV80UEpXNnZ0QVN3dTVKODZwdmJSLWpreEVGemd4U3NZd2tuczRscDIyMnd3d0NnanpFb3pXYVJlSTUzTlJQakw3SlUtcE50RVJzU0JsdjBR?oc=5",
-       "source": "CNBC",
-       "date": "2026-11-30T12:50:41+00:00"
+       "title": "Michael Burry Flags Nvidia Stock Risk After Report Of 40% Drop In AI Chip Rental Prices",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWWhMbV9FOW1RV3RWVFpLa2ZYMUZTU0NUS1hGb2tjc3phVDc1SzZmWExwaVhJNm5YVHQ1YzJqd2xkQlpVbVhqZzUtUW5TUTI4eUVkZ2VaRUUzR1JjeERNeVd0WG1oMXFsd0RycnNJWDIzQ3VzQnlSVnhNY0poUWlPMGhXeE1uUkVJVlNnZGxuZ3NWdDZWQjNVXzUtcGdqQQ?oc=5",
+       "source": "Yahoo Finance",
+       "date": "2026-12-01T02:41:00+00:00"
       },
       {
-       "title": "Stocks rally in risk-heavy week, Nvidia back in spotlight",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkxmREhBQXU1TzhXLV8xUXB5bGhjZ0VfbVd4ZVlPbFRQWkdKTzdpV2U0c2ZocTVTWkZSUkpzSUYzZ3BZRWN5R0NGNVR3clJaOW5GSU1oRk9nbXl4OXNTMnI4bzBUOVgzY295SDhrd19DXzVWUnA5M1lHZjNoU25WQnhFaw?oc=5",
-       "source": "Reuters",
-       "date": "2026-11-30T00:59:00+00:00"
+       "title": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back?",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUmF3VEVLT29CRHNqTnl2RGF1VEh6cUxTVzlvMjA5aWJtWnNzcVJNdl9LWktDclRUUUIwVWVsMzZQTzNCZmEtbERyaWRNSER2WmoyelFLcUhQenVhZTNsNko4Wk8zMjdWc1huaTRvQ3NuWFotQ0pyTnRxT04yOGxjMnRrTWp2UWt3YlB5c0kzODU1d0RLTTQw?oc=5",
+       "source": "Yahoo Finance",
+       "date": "2026-11-30T19:57:13+00:00"
       }
      ]
     },
@@ -617,24 +617,24 @@
      "symbol": "GOOGL",
      "name": "Alphabet",
      "quote": {
-      "price": 286.8819885253906,
+      "price": 295.1600036621094,
       "prev": 274.9599914550781,
-      "chg": 4.3359024733822915,
+      "chg": 7.346527798511171,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
      "news": [
       {
-       "title": "Is Now the Perfect Time to Buy Alphabet Stock? Here\u2019s What History Says",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS0NfZWpkekM0T2ljVVhCTGQtdVVrcGVVaTZ4eUVoUmVMMnl3Rm43SE5YZHAxalFiMEJ4VXNoNzh0QVJsUU9SWDFMMU5zejVSS0RoM1pRTElrOXIzZXVDam9uSHY0QlNSWGlOeUFNNVZ6MWtEQzFRTWJha1ZlejdpZTdiVUJOVlZXY0tvWVZVRFFFMWlaU2JOeHVB?oc=5",
-       "source": "Yahoo Finance",
-       "date": "2026-11-30T10:05:02+00:00"
-      },
-      {
        "title": "3 Reasons to Buy and Hold Alphabet Stock Right Now",
        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZjIyM3hJNEZWSVZMSTd6U19BX3NoeHVfbXR4Y0pvTmx0VC1JanVkNkVOVFg4eFNqX1RjOU5ablJoNjlGR2tlQVlZM0VNSXczWmhxSU5ZMXhhc3Ffck1BeUdIOHRGNFZKc1RtVUkxcnZsSDdsdW1lZnhpVDl3Y0o2cDcwd2JvSi1QcE1FX250bGFLWXZyWm13?oc=5",
        "source": "Yahoo Finance",
        "date": "2026-11-29T21:20:02+00:00"
+      },
+      {
+       "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzZWTzRpT2hqY0V0dzRQaUxuMG9mTEs2dl84cFc5dzhpOHBfWUtGTkE2Wi1uaU55bFc1QUdhVUdnbjd1OTk2QjZoTXhFS29MaUlkdXI3bm91d2x3Wk56UVVVUFcyQ3hDNENaZTAxRGo3Ql9wbGREbUl3VHZqZnNaY0pIdmZsUTc2aXdsY2JYcVUxQ2c1a08xd0c3QWJleGlLYlpvNUlaUC1pWUJGVFRGaHZXdw?oc=5",
+       "source": "Yahoo Finance",
+       "date": "2026-11-29T09:32:02+00:00"
       }
      ]
     },
@@ -642,9 +642,9 @@
      "symbol": "AMZN",
      "name": "Amazon",
      "quote": {
-      "price": 257.6199951171875,
+      "price": 258.739990234375,
       "prev": 254.1199951171875,
-      "chg": 1.3773020884822351,
+      "chg": 1.8180368353371668,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
@@ -667,24 +667,24 @@
      "symbol": "META",
      "name": "Meta Platforms",
      "quote": {
-      "price": 630.2000122070312,
+      "price": 633.469970703125,
       "prev": 628.9600219726562,
-      "chg": 0.19714929265073344,
+      "chg": 0.7170485520405334,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
      "news": [
       {
-       "title": "Apple's Biggest Advantage in the AI Agent Race Could Be Meta's Biggest Risk",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPazhnYlJDRm5JU0pmV3BLTWh1bTNZT29BODdxSFlNRElYUHROQ2RhcHI2bnEtSE5fNlN3dGZCSG9FQm9YN3d3SXV3b1BRdWxEM3EzQ3IyMVhEbmZxZEE2SkVsSGNMb2s0aUlhQWtCMTdMQzR3Y05GQ3dESVJ3MjJ4WmdQeVVfd2IyYTRFUno1WUdxd0FQcVoxOElhNDhiZw?oc=5",
+       "title": "Meta\u2019s Alexandr Wang Flags Muse Growth: Reports Say Muse Placed 53% Of Agentic AI Orders During Black Friday Week",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdW5nVlpTTFdMay0xZ19VUFM4LURPUzBleGVkZWFsYjJnbWE1MTlyQ0w2QXZ0UmtLTnB5cEJ5cGI5TnlBZjdfWlJ0a1Jnend0aTI1ck1zQXEzWmczelJkaWlPVGdId0dfaUI2ZnpzVGhuUU1wUDBjTm04NTFNZGk3M201aW1wZmttMjYzOS1IMlQwRzU3Q29Rbw?oc=5",
        "source": "Yahoo Finance",
-       "date": "2026-11-28T15:55:00+00:00"
+       "date": "2026-11-30T08:28:50+00:00"
       },
       {
-       "title": "Is Meta Stock a Buy as Amazon Reportedly Weighs Letting Its AI Shopping Agent Back In?",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdnd6WlR3OUtPMjF3QjdXcjRsdUdoQXBjREJWY2ZIYWZwWUp3OHpIZDRDQUU5NWdSVTd5QlUxMG1wVTZCT09EU3VrREMwZ2xTTzBkUW9kZ1ZVeE5LaGlyaENhRnlZTmkyejE0MTExd1E5M2V5YW1leUduYUctYVFKQVI3MXFRb0hXdUhZcW5Sa3JvNS12ZkFpSWFiTkJHZw?oc=5",
+       "title": "Does Retailer Deals Change The Bull Case For Meta (META)?",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd0Z0UGtkZkxvYllYa3IxREV4eVRxOW9ZdVF2QzFGR1pOV1NobFdpOVRVY0RWeGRmdWNXbWZ2VS1na3JielFqWEpLOWZQY3NLRzhMNHdIYTFHbjFuWU8xNko0YXZBMFg1RVRHWDhNSUV0eHp0RVRKQlBOQkNSZXJMdDRmUlk5QW4yTHdwRDNQNmtIOV9fMlJNei1hUHQ?oc=5",
        "source": "Yahoo Finance",
-       "date": "2026-11-27T11:33:02+00:00"
+       "date": "2026-11-28T17:09:36+00:00"
       }
      ]
     },
@@ -692,24 +692,24 @@
      "symbol": "TSLA",
      "name": "Tesla",
      "quote": {
-      "price": 407.6000061035156,
+      "price": 413.7300109863281,
       "prev": 400.0,
-      "chg": 1.9000015258789027,
+      "chg": 3.4325027465820224,
       "currency": "USD",
       "asof": "2026-11-30T00:00:00-05:00"
      },
      "news": [
       {
-       "title": "SpaceX Stock Is Missing Out On the AI Rebound Even as Tesla Jumps",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5Z1ByenoxSHNkU0ttV2pPanNMYldTYlhVNkVERG9YdERSYU1oaUNDRXFnS1ZIem9fd280YTJLbGRGcTFwWGlkSHhnblEzTm1fNHJNRGpia21RM2tEd2ZIUVJySFBGNU5yRjNKLUJJWlowRzJqUndpVDhlS0pRdw?oc=5",
-       "source": "Barron's",
-       "date": "2026-11-30T14:48:00+00:00"
+       "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
+       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5reHpBTl82bUJKa2xCWVd3RG5NZU1kZkxIYlVGTE82by1rS0liN0puRDljVTFESENPdjlseVp5Y2lBanlZMk1qeUp4RE82aUZUSVFia3BlMEVDZ3dYM0FjX1ZJTDg3WnRKMzZMd2VMeG5xWHhB?oc=5",
+       "source": "CNBC",
+       "date": "2026-11-30T20:27:23+00:00"
       },
       {
-       "title": "Tesla stock rises, SpaceX shares slip as merger talks advance",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTWhSZHprT2ZybTU4cTN6MGRkTmsydFRtTTF1X0djMTlPbDNQMEMxQ2drRlZSYWFFQklkR2gtR1dCeTFJSENUNjFydVp2WkVJanMxdGhDVHNEUmw0YllBRUxvYnhzVENpd01kTjRNaDZhMjh1ZDNqaEI3MGdKNG1yR3N3dTdYMVh6TGpCYlhkeFd0VTdnb1Y0R1hiQ0dsUER3X1B2Nk81UzVTZ3o5TGk4cmcxZ19UNnNXQ0l4SzYtWUk3UQ?oc=5",
-       "source": "Yahoo Finance",
-       "date": "2026-11-30T13:59:50+00:00"
+       "title": "Tesla and SpaceX Stocks Rise on Merger Chatter. Be Careful What You Wish For.",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5Z1ByenoxSHNkU0ttV2pPanNMYldTYlhVNkVERG9YdERSYU1oaUNDRXFnS1ZIem9fd280YTJLbGRGcTFwWGlkSHhnblEzTm1fNHJNRGpia21RM2tEd2ZIUVJySFBGNU5yRjNKLUJJWlowRzJqUndpVDhlS0pRdw?oc=5",
+       "source": "Barron's",
+       "date": "2026-11-30T18:07:00+00:00"
       }
      ]
     }
@@ -719,10 +719,40 @@
  "failed": [],
  "general_news": [
   {
-   "title": "Stock Market Forecast for December 2026: Wall Street Weighs Fed Rate Hikes Against AI Turmoil",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3czd1BNNVFPUklqRHB5d1dfVzVBTnBrQlI5Q2Y5MmttbWdSVWlVRXdnblB2Mk02U2x3ZFM4dHV1V1RyUlVpUllGMGVvRGJrOTd5T2F0OU1pVW9hWGRFYzdLb2JaQTBQb3BHYzJfakJJR1hmU1dRSmM1NFE2MTdhcVB3?oc=5",
-   "source": "Barron's",
-   "date": "2026-11-30T10:15:00+00:00"
+   "title": "This Is Why I Don't Think This Bull Market Is Over (NYSEARCA:SPY)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejJEVGdlM0tCeVMzQUs1cUpfZ2l5MUd4YmM5SVlFZl9oQ3BSYkUtdzZHcnRHbmNtZFlmaUNreHRYTTBMeHlGQXU2OEZtd3UyVUpRY08zRHhIajRkV2hHN2prbGZqVVZjVHdWVnJKWW1QQ184YnhDcm0wY24tNnZuT281MjJUQWYtSU1nalB3?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-11-30T22:33:13+00:00"
+  },
+  {
+   "title": "I Used to Panic When Markets Dropped. Here's the 1 Mindset Shift That Changed My Outlook.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT29nTkpIRXBQRmNYSG9VX2hnaEV5UkE2YUttc0hHRHZqbkI1NjV2Y3ZsNTdOSTd0RDMyVmdIS1lMc2YzMlZ2S01yM0JMQ0hCUElFWmFOSDMzV1o0bkxGeGRtSm5FRjRuR1FWdGllM0x2UkozS3dxemdwRVlUTHl3U1k3c2lCWS1ib2NNaWJ1QzJFOFRpRVVPZ0d1UGZrZTFZMjlSQkZqWEpZcUYzYWVES2ZtX0Qyb2Z5aWwxVkJHRWg1TGhjM1ZXYw?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-11-30T21:11:01+00:00"
+  },
+  {
+   "title": "3 ETFs Flashing Recession Warning Signs Right Now",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMmt3MG9rMUxTdFRXcGdpMXloVW9VN1U4ekJNSTNhb1ZJV1dod2lKaVpsOUJyZmVlSnIwaUhodjVEMlFJN1dlVTFIbzQ5d0NlMGxEUDhreTZQZThFSGludmJtdzlPOG44RFplMFVTTGlGYXZTdFZFWXpiaXRWakJSYTRqeE52NFlGdGRHTUtuQTBCRWo5bmc?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-11-30T19:28:48+00:00"
+  },
+  {
+   "title": "If an Artificial Intelligence (AI) Bubble Bursts, Here's the 1 Move Warren Buffett Would Make",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM3ZzUW44RjFCSzdtMWFWdEZRcDlpYVIyQkxmUE5MV1RiNWx4SnlsYzhnZnBaakdVT0RRYWhpa2JfWjRfdDRyX0s4M1ZkRV9QV21adWx2M2pEU3l5UVZCeS1Kc0V3VFlEbUlNWDVrU3BFZUZLYS1PWFJZWl9aX21Pby1GSjZ4dmxSd09wNDhyaVdBTEFlN0xsbk1XakMtbEhxb0lRX2xBb0pFNV9YS01lMGgxTEZlTHRhVS1KUk9hTEk4Sk9DbWtKV3l0NWY3Zw?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-11-30T18:15:03+00:00"
+  },
+  {
+   "title": "Morgan Stanley\u2019s Wilson Says Buy Stocks Before Fed Risks Clear",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWkRFZEdkOV9KdldIQmtzc0ZSdUYwOEFpSkFZUnFTeTgwWG5QQjQyaDFTeEVSZ2hZSmRoMThrWVlzUl9JNF9nQnBBcFVPa0VNOFdrWUpIRUtvSkE0TV9XYXhhRnltRVI5aGpjVnRhUk9ITUNuWjFZS1ZEcmdLTkoyUmVlOFpXRkRoUW1CazNzZ0xFT2ZLRU5OUTFDbw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-11-30T09:46:25+00:00"
+  },
+  {
+   "title": "Warren Buffett's \"Unwavering Conclusion\" Is 4 Words Long. It's His Answer to Stock Market Scares.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY0R5aFQ5MmdDcjRCRFNfd1Y5dVdhMU1ONExQVTFPaUpqelZ1N3pydks4cTRiQnJ1ZVhlY3lMN1EwckdnMGU3Tk10Q3lDV3ZDbV9YM0JzMTcyTFpqYjk1VzhLNVZUVTVjUUgtRU5YdGVfV2ZMc21qY2VwVVdqRjBONlZ4RmxyT0ZXZE9ORXhZeVZsMWZCeVltSlF5UVBRTlhkWXRlWkpycw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-11-29T10:38:00+00:00"
   },
   {
    "title": "Peter Schiff Says America Made A 'Deal With The Devil' To Avoid Financial Crisis \u2014 Warns US Economy Is 'One Gigantic Bubble' Waiting To Burst",
@@ -743,34 +773,10 @@
    "date": "2026-11-28T23:53:57+00:00"
   },
   {
-   "title": "Is This the End of the AI Bubble? Here's Why I'm Not Worried, and How I'm Investing Now.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWV1X0FpalhyYVl2eWJNbUhHNU93d1Z0Ukw2anVpMkl6TndjdWFwWXpjN2tfSE11WDI4eF9GR0VPcG15ang5TEd5N1RmSWllZGRhbXN6TGd4djBSQW45Szh1SzNJblppcFgySkhRSW9OQ1VXanRnYXZsWHpBaXMzVjVmcWxNbnI1TVNmV1dVdks?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-11-28T21:23:02+00:00"
-  },
-  {
-   "title": "If A Stock Market Crash Is Coming, Warren Buffett Says This Is the Smartest Move You Can Make",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNajJfZUotekl2ZGFnbVRjU0JtMzJTLVd3RlJTakhELUl6bnZYbC1sTEpkcC1Dc19ocWFuR2UwY0hoaDk3ckQ0TU15eXFwT1RmLXctckU3UU1kekk4d3JEczlVVEJQZlZiVzM1TWFqeE5VNUY0dDJraDBpT09pVjZzUGVhRlh3bHlhdktlSTFfejlSZXRRSzlJQVF2WEZLQQ?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-11-28T08:20:00+00:00"
-  },
-  {
    "title": "Capital Tankers Corp. (CAPT) Transfers Shares to Euronext Oslo B\u00f8rs",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWEZkYmVpZmUtZkdNRmtwMEQtVWVSTFhJTHptWnhtaGxwNU0wa0xLT05QYXlKbWFicjVtZE9WVDZlVjhsZnozakdkUUlIYURHekxUQ0g4NDloTDQzU1hmNUo3MURGVzRrQUNRTTJuSVVaWW9WU0ZrQ21RM3kwVkV4TEkzeVpqeTVsTUNSdl9mVHktSGJqbzBuT3BabXpqQTJ4S2hPVFBWRWZVQmdtUTQzc1BLQzVPenM3ckQyNG9IZmZNZWll?oc=5",
    "source": "TradingView",
    "date": "2026-11-25T07:00:00+00:00"
-  },
-  {
-   "title": "MPC Container Ships ASA Reports Q3 2026 Results",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWW5yY0V5dkJ2Y0tLVUdQc3NDSnIzV3Z4WFNXWlJRYXBxZ250WWp6U2xVZDlfUW56UGREcWNTOE9XNEZvYl9PZW1FXzNGQklDRVpYVHM4c3Zwbk84bjZLSG1ub2xpY21vOWRMc05rNkFqY0pwZDZDTmh4bmwxYjNuOE1xT0l0TlhDSm5xcDd3VUxGaUtQaDhGWUFVSF9rM0NLajA2TTlPSWpSYTM2U0RDQmhHZmJadWFTRU5jNW5LNnEyendwemRONkxNY0F2QXBwR1Nj?oc=5",
-   "source": "Finansavisen",
-   "date": "2026-11-25T06:00:00+00:00"
-  },
-  {
-   "title": "PPI Public Property Invest AB: Transactions carried out under the share buy-back program",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWGR5aVBPSE1XX2txdk1QWlVkRjcwU0tuc2s0dzllOGV0bGpHbjVpWjRzN2xSRGFBRGhqaEhhWFdqejFIVVVSTEJrVE1PSWp2VHhLcHljaEp4RjVkbkU1WGFHUWJuc0packRnY0Z2czFmS0h0SWNaYWU5NVNCYXNuUEQtVXlhNnBsbW5zRE5HTHhLT0pmVkRKN3NBOE1YektQOHRNUjdHanh4akd5T0RlRUt6TG85YjAwS2FHLXlEeVNfdnU5LV9ZQXFnNm1RaG9LWF9DVjFOVlpsZnUwNkhrY2E3QXhqUDVw?oc=5",
-   "source": "TradingView",
-   "date": "2026-11-24T16:10:00+00:00"
   },
   {
    "title": "Capital Tankers Corp. \u2013 Approval and publication of prospectus and transfer of listing from Euronext Growth Oslo to Euronext Oslo B\u00f8rs",
@@ -783,12 +789,6 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0dWOV8zVUpMcUhpcW1Lb25FYTNCNjY0NVN3MGU0SDQyWm90VzZyN1ZqTVdzTXFPQmJ5dTZpRXhIQXd6TnBtNlNQOGQya2RuUHVINVNkSlQzRS1ld205QUZ2ejU5YU9NQTR2QmFsSTFNNXFMYUUtZGl1amYyTTA3dXZnbjBKZnR1M3ZKc2VIdDBBTmRHdDBOUG00cU9kazZDS0NTdFBROURjQ0htSHEtYkNaQ3hWR0E2cGgxTVQ5SHBGXzcyS1BZRkMzRQ?oc=5",
    "source": "The Globe and Mail",
    "date": "2026-11-24T10:49:38+00:00"
-  },
-  {
-   "title": "IDEX Biometrics appoints Heikki Henriksen as Chief Identity & Payments Officer",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMUZJNDJTNnZFNXluc3VqbUxMa2JTcVJwczBEak9VYnZRSFRtcGhQa29EOUxWV2J6OXFXdlRfdUVxM1RqaHN1aUdzR0R1ME9VeV90TEp6ZUxXTWRiLTVjOWUxaE5JZHlkNnhua3JFV3dfcHJaN2toQlZkU2ItWGJxc1h2bWJDb0VMMjhjYXRoX0FGM3BIeEhYRkltdmxCSWI2bFlHNE82TjZKa1UzX3JQUlBBU2Rqc2duVTdPd2F1bmFWSVltU2ktTTRqYkkwVHJyWVJXVzRrWUJkUQ?oc=5",
-   "source": "TradingView",
-   "date": "2026-11-24T06:00:00+00:00"
   }
  ]
 }
